@@ -1,0 +1,57 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+   xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="FA99ED27-5B3D-4A07-A602-F998D2785DEE"
+   crs:SupportsAmount="True"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="True"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:CameraModelRestriction=""
+   crs:Copyright="Nic Neumann Photography"
+   crs:ContactInfo=""
+   crs:Version="14.0"
+   crs:ProcessVersion="11.0"
+   crs:Highlights2012="-35"
+   crs:Shadows2012="+25"
+   crs:Whites2012="-20"
+   crs:Blacks2012="+20"
+   crs:Dehaze="+6"
+   crs:Clarity2012="+3"
+   crs:Saturation="-10"
+   crs:SaturationAdjustmentOrange="-8"
+   crs:SaturationAdjustmentYellow="-25"
+   crs:SaturationAdjustmentGreen="-40"
+   crs:LuminanceAdjustmentGreen="-30"
+   crs:SaturationAdjustmentBlue="-15"
+   crs:SplitToningShadowHue="+40"
+   crs:SplitToningShadowSaturation="+8"
+   crs:SplitToningHighlightHue="+45"
+   crs:SplitToningHighlightSaturation="+3"
+   crs:GrainAmount="+28"
+   crs:GrainSize="+25"
+   crs:GrainFrequency="+45"
+   crs:ToneCurveName2012="Custom"
+   crs:HasSettings="True">
+   <crs:Name><rdf:Alt><rdf:li xml:lang="x-default">Warm Film</rdf:li></rdf:Alt></crs:Name>
+   <crs:ShortName><rdf:Alt><rdf:li xml:lang="x-default">Warm Film</rdf:li></rdf:Alt></crs:ShortName>
+   <crs:SortName><rdf:Alt><rdf:li xml:lang="x-default">4 Warm Film</rdf:li></rdf:Alt></crs:SortName>
+   <crs:Group><rdf:Alt><rdf:li xml:lang="x-default">Family Presets</rdf:li></rdf:Alt></crs:Group>
+   <crs:Description><rdf:Alt><rdf:li xml:lang="x-default">Soft, warm and film-like with gentle grain. Best for golden light, dinners, gatherings and family portraits.</rdf:li></rdf:Alt></crs:Description>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 28</rdf:li>
+     <rdf:li>60, 58</rdf:li>
+     <rdf:li>128, 124</rdf:li>
+     <rdf:li>190, 178</rdf:li>
+     <rdf:li>255, 226</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>
