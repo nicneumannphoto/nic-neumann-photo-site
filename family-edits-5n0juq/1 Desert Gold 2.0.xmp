@@ -1,0 +1,84 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+   xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="CA39770B-5DDC-438D-8E64-A7472DEF8912"
+   crs:SupportsAmount="True"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="True"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:CameraModelRestriction=""
+   crs:Copyright="Nic Neumann Photography"
+   crs:ContactInfo=""
+   crs:Version="14.0"
+   crs:ProcessVersion="11.0"
+   crs:Contrast2012="+18"
+   crs:Highlights2012="-50"
+   crs:Shadows2012="+8"
+   crs:Whites2012="-18"
+   crs:Blacks2012="-25"
+   crs:Dehaze="+10"
+   crs:Clarity2012="+4"
+   crs:Saturation="-6"
+   crs:Vibrance="+12"
+   crs:HueAdjustmentRed="+8"
+   crs:SaturationAdjustmentRed="-5"
+   crs:HueAdjustmentYellow="-18"
+   crs:SaturationAdjustmentYellow="-12"
+   crs:HueAdjustmentGreen="-30"
+   crs:SaturationAdjustmentGreen="-38"
+   crs:LuminanceAdjustmentGreen="-28"
+   crs:SaturationAdjustmentAqua="-40"
+   crs:SaturationAdjustmentBlue="-34"
+   crs:LuminanceAdjustmentBlue="-22"
+   crs:SplitToningShadowHue="+28"
+   crs:SplitToningShadowSaturation="+14"
+   crs:SplitToningHighlightHue="+46"
+   crs:SplitToningHighlightSaturation="+16"
+   crs:SplitToningBalance="+10"
+   crs:PostCropVignetteAmount="-10"
+   crs:PostCropVignetteMidpoint="+50"
+   crs:PostCropVignetteFeather="+70"
+   crs:PostCropVignetteRoundness="+0"
+   crs:PostCropVignetteStyle="+1"
+   crs:GrainAmount="+22"
+   crs:GrainSize="+35"
+   crs:GrainFrequency="+55"
+   crs:ToneCurveName2012="Custom"
+   crs:HasSettings="True">
+   <crs:Name><rdf:Alt><rdf:li xml:lang="x-default">Desert Gold 2.0</rdf:li></rdf:Alt></crs:Name>
+   <crs:ShortName><rdf:Alt><rdf:li xml:lang="x-default">Desert Gold 2.0</rdf:li></rdf:Alt></crs:ShortName>
+   <crs:SortName><rdf:Alt><rdf:li xml:lang="x-default">1 Desert Gold 2.0</rdf:li></rdf:Alt></crs:SortName>
+   <crs:Group><rdf:Alt><rdf:li xml:lang="x-default">Family Presets 2.0</rdf:li></rdf:Alt></crs:Group>
+   <crs:Description><rdf:Alt><rdf:li xml:lang="x-default">Warm, golden and sun-baked. Rich skin, rust reds, soft desert sky. Best for sunny outdoor photos, trips and golden hour.</rdf:li></rdf:Alt></crs:Description>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 4</rdf:li>
+     <rdf:li>52, 42</rdf:li>
+     <rdf:li>128, 126</rdf:li>
+     <rdf:li>200, 208</rdf:li>
+     <rdf:li>255, 248</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Red>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>128, 134</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Blue>
+    <rdf:Seq>
+     <rdf:li>0, 6</rdf:li>
+     <rdf:li>128, 120</rdf:li>
+     <rdf:li>255, 238</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Blue>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

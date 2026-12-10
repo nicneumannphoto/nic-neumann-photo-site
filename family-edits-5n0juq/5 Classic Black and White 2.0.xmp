@@ -1,0 +1,62 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+   xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="80A3118B-2AFD-40D3-A97C-52D3781ADDEF"
+   crs:SupportsAmount="True"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="True"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:CameraModelRestriction=""
+   crs:Copyright="Nic Neumann Photography"
+   crs:ContactInfo=""
+   crs:Version="14.0"
+   crs:ProcessVersion="11.0"
+   crs:ConvertToGrayscale="True"
+   crs:Contrast2012="+30"
+   crs:Highlights2012="-38"
+   crs:Shadows2012="+14"
+   crs:Whites2012="+14"
+   crs:Blacks2012="-38"
+   crs:Dehaze="+16"
+   crs:Clarity2012="+10"
+   crs:GrayMixerRed="+8"
+   crs:GrayMixerOrange="+12"
+   crs:GrayMixerYellow="+4"
+   crs:GrayMixerGreen="-18"
+   crs:GrayMixerAqua="-28"
+   crs:GrayMixerBlue="-40"
+   crs:GrayMixerPurple="-15"
+   crs:GrayMixerMagenta="-8"
+   crs:PostCropVignetteAmount="-12"
+   crs:PostCropVignetteMidpoint="+50"
+   crs:PostCropVignetteFeather="+70"
+   crs:PostCropVignetteRoundness="+0"
+   crs:PostCropVignetteStyle="+1"
+   crs:GrainAmount="+32"
+   crs:GrainSize="+40"
+   crs:GrainFrequency="+60"
+   crs:ToneCurveName2012="Custom"
+   crs:HasSettings="True">
+   <crs:Name><rdf:Alt><rdf:li xml:lang="x-default">Classic Black and White 2.0</rdf:li></rdf:Alt></crs:Name>
+   <crs:ShortName><rdf:Alt><rdf:li xml:lang="x-default">Classic Black and White 2.0</rdf:li></rdf:Alt></crs:ShortName>
+   <crs:SortName><rdf:Alt><rdf:li xml:lang="x-default">5 Classic Black and White 2.0</rdf:li></rdf:Alt></crs:SortName>
+   <crs:Group><rdf:Alt><rdf:li xml:lang="x-default">Family Presets 2.0</rdf:li></rdf:Alt></crs:Group>
+   <crs:Description><rdf:Alt><rdf:li xml:lang="x-default">Bold, timeless black and white. Deep blacks, bright whites and a dramatic desert sky. Great for portraits, couples and big family groups.</rdf:li></rdf:Alt></crs:Description>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>48, 34</rdf:li>
+     <rdf:li>128, 126</rdf:li>
+     <rdf:li>206, 218</rdf:li>
+     <rdf:li>255, 252</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

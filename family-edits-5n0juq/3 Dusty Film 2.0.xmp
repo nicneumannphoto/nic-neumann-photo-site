@@ -1,0 +1,85 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+   xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="84CF84AD-CF95-445A-AC93-BD13CCABDC2B"
+   crs:SupportsAmount="True"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="True"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:CameraModelRestriction=""
+   crs:Copyright="Nic Neumann Photography"
+   crs:ContactInfo=""
+   crs:Version="14.0"
+   crs:ProcessVersion="11.0"
+   crs:Contrast2012="+14"
+   crs:Highlights2012="-35"
+   crs:Shadows2012="+15"
+   crs:Whites2012="-20"
+   crs:Blacks2012="-10"
+   crs:Dehaze="+6"
+   crs:Clarity2012="-3"
+   crs:Saturation="-18"
+   crs:Vibrance="+4"
+   crs:HueAdjustmentRed="+8"
+   crs:SaturationAdjustmentRed="-4"
+   crs:SaturationAdjustmentOrange="-6"
+   crs:HueAdjustmentYellow="-20"
+   crs:SaturationAdjustmentYellow="-20"
+   crs:HueAdjustmentGreen="-30"
+   crs:SaturationAdjustmentGreen="-35"
+   crs:LuminanceAdjustmentGreen="-28"
+   crs:SaturationAdjustmentAqua="-20"
+   crs:SaturationAdjustmentBlue="-25"
+   crs:LuminanceAdjustmentBlue="-18"
+   crs:SplitToningShadowHue="+190"
+   crs:SplitToningShadowSaturation="+16"
+   crs:SplitToningHighlightHue="+44"
+   crs:SplitToningHighlightSaturation="+20"
+   crs:SplitToningBalance="-10"
+   crs:PostCropVignetteAmount="-14"
+   crs:PostCropVignetteMidpoint="+45"
+   crs:PostCropVignetteFeather="+75"
+   crs:PostCropVignetteRoundness="+0"
+   crs:PostCropVignetteStyle="+1"
+   crs:GrainAmount="+40"
+   crs:GrainSize="+40"
+   crs:GrainFrequency="+50"
+   crs:ToneCurveName2012="Custom"
+   crs:HasSettings="True">
+   <crs:Name><rdf:Alt><rdf:li xml:lang="x-default">Dusty Film 2.0</rdf:li></rdf:Alt></crs:Name>
+   <crs:ShortName><rdf:Alt><rdf:li xml:lang="x-default">Dusty Film 2.0</rdf:li></rdf:Alt></crs:ShortName>
+   <crs:SortName><rdf:Alt><rdf:li xml:lang="x-default">3 Dusty Film 2.0</rdf:li></rdf:Alt></crs:SortName>
+   <crs:Group><rdf:Alt><rdf:li xml:lang="x-default">Family Presets 2.0</rdf:li></rdf:Alt></crs:Group>
+   <crs:Description><rdf:Alt><rdf:li xml:lang="x-default">Retro and nostalgic. Faded film color, cool teal shadows, warm highlights and visible grain. Fun for holidays, snow and cozy gatherings.</rdf:li></rdf:Alt></crs:Description>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 16</rdf:li>
+     <rdf:li>55, 48</rdf:li>
+     <rdf:li>128, 126</rdf:li>
+     <rdf:li>200, 204</rdf:li>
+     <rdf:li>255, 242</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Red>
+    <rdf:Seq>
+     <rdf:li>0, 6</rdf:li>
+     <rdf:li>128, 132</rdf:li>
+     <rdf:li>255, 252</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Blue>
+    <rdf:Seq>
+     <rdf:li>0, 14</rdf:li>
+     <rdf:li>128, 122</rdf:li>
+     <rdf:li>255, 232</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Blue>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>
